@@ -2,7 +2,7 @@
 
 ![todo](https://github.com/user-attachments/assets/dfa1f191-13db-41cd-8a47-256079846423)
 
-  - [Demo Project](https://amirmohammadianaftah.github.io/ToDo-List/)
+  - [Demo Project](https://amirmohammadianaftah.github.io/To-Do-List/)
   - 
 - Developed by Amir Mohammadian
 - Created - 2024-10-17
